@@ -110,8 +110,8 @@ while ($executando) {
         '9' {
             Clear-Host
             Write-Host "Verificando integridade dos arquivos do sistema (SFC)..." -ForegroundColor Yellow
-            Start-Process "sfc" -ArgumentList "/scannow" -Wait
-            Write-Host "`nVerificacao e reparo finalizados!" -ForegroundColor Green
+            sfc.exe /scannow
+            Write-Host "`nVerificacao finalizada. Confira o resultado acima." -ForegroundColor Green
             Pause
         }
         '10' {
